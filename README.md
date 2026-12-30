@@ -48,6 +48,13 @@ The error-correction lab compares an ideal independent bit-flip repetition model
 
 ![Repetition-code exact curve and synthetic Monte Carlo results](results/repetition_results.png)
 
+## Advanced Quantum Computing Credentials
+
+- **QZinc – Quantum Error Correction**, QWorld QClass 2023/2024, May 2024.
+- **QTitanium – Topological Quantum Computing**, QWorld QClass 2023/2024, May 2024.
+
+[View certificates](certificates/)
+
 ## Research and teaching context
 
 Dr. Altay's experience in quantum programming workshops, variational computing, quantum natural language processing and comparative quantum machine learning motivates the selected topics. A EuroHPC Quantum Access Pilot allocation has been awarded for planned research on physical hardware. No hardware data from that allocation are included here, and simulated outputs must not be cited as completed QPU experiments.
