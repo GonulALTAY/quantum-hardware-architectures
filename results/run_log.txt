@@ -1,0 +1,50 @@
+{
+  "scope": "synthetic local simulations, not hardware measurements",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "platform_rows": 9,
+  "routing": [
+    {
+      "topology": "complete",
+      "gate_count": 5,
+      "cx_count": 2,
+      "depth_layers": 5,
+      "no_cx_fault_proxy": 0.9801,
+      "unitary_equivalent": true
+    },
+    {
+      "topology": "line",
+      "gate_count": 11,
+      "cx_count": 8,
+      "depth_layers": 11,
+      "no_cx_fault_proxy": 0.9227446944279201,
+      "unitary_equivalent": true
+    }
+  ],
+  "repetition_rows": 7,
+  "readout_example": {
+    "true": [
+      0.25,
+      0.75
+    ],
+    "expected_observed": [
+      0.315,
+      0.685
+    ],
+    "inverted_exact": [
+      0.25,
+      0.75
+    ]
+  },
+  "density_matrix_at_20us": [
+    [
+      0.6417343447131054,
+      0.38940039153570244
+    ],
+    [
+      0.38940039153570244,
+      0.35826565528689464
+    ]
+  ]
+}

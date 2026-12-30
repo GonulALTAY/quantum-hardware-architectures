@@ -1,0 +1,9 @@
+{
+  "provenance": "Invented numerical teaching profiles; not representative specifications of actual platforms or providers.",
+  "units": "microseconds for gate and coherence times; probability for gate_error",
+  "profiles": [
+    {"name":"A: fast / short coherence","gate_us":0.3,"t1_us":60,"t2_us":80,"gate_error":0.012},
+    {"name":"B: slow / long coherence","gate_us":150,"t1_us":100000,"t2_us":60000,"gate_error":0.003},
+    {"name":"C: intermediate","gate_us":2,"t1_us":800,"t2_us":500,"gate_error":0.020}
+  ]
+}

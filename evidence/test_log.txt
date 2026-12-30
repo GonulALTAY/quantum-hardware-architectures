@@ -1,0 +1,21 @@
+test_channel_ground_state (test_experiments.TestHardwareLabs.test_channel_ground_state) ... ok
+test_channel_trace_psd_and_hermiticity (test_experiments.TestHardwareLabs.test_channel_trace_psd_and_hermiticity) ... ok
+test_decay_constants (test_experiments.TestHardwareLabs.test_decay_constants) ... ok
+test_disconnected (test_experiments.TestHardwareLabs.test_disconnected) ... ok
+test_double_flip_not_correctable (test_experiments.TestHardwareLabs.test_double_flip_not_correctable) ... ok
+test_illegal_edge_detected (test_experiments.TestHardwareLabs.test_illegal_edge_detected) ... ok
+test_native_h (test_experiments.TestHardwareLabs.test_native_h) ... ok
+test_nonphysical_t2 (test_experiments.TestHardwareLabs.test_nonphysical_t2) ... ok
+test_parallel_depth (test_experiments.TestHardwareLabs.test_parallel_depth) ... ok
+test_readout_matrix (test_experiments.TestHardwareLabs.test_readout_matrix) ... ok
+test_repetition_exact (test_experiments.TestHardwareLabs.test_repetition_exact) ... ok
+test_repetition_simulation_seed (test_experiments.TestHardwareLabs.test_repetition_simulation_seed) ... ok
+test_routing_all_basis_states (test_experiments.TestHardwareLabs.test_routing_all_basis_states) ... ok
+test_single_bit_flip_syndrome (test_experiments.TestHardwareLabs.test_single_bit_flip_syndrome) ... ok
+test_wilson_interval (test_experiments.TestHardwareLabs.test_wilson_interval) ... ok
+test_zero_time (test_experiments.TestHardwareLabs.test_zero_time) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.060s
+
+OK
